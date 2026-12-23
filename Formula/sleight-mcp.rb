@@ -1,8 +1,8 @@
 class SleightMcp < Formula
   desc "Deterministic action layer for macOS agents (MCP server)"
   homepage "https://sleight.sh"
-  url "https://sleight.sh/dl/sleight-0.9.1.zip"
-  sha256 "5503b22cbf46a0089eedd2dd062a6fdc1318dedbff6a423a122444868a07569a"
+  url "https://sleight.sh/dl/sleight-0.9.2.zip"
+  sha256 "bef90e6b2a96e69ef864c62d7957dad03f7b4a171353957e2d16ae4ebae16657"
   license "Apache-2.0"
 
   livecheck do
