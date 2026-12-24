@@ -11,11 +11,9 @@ class SleightMcp < Formula
   end
 
   bottle do
-    root_url "https://github.com/wuwuwu/homebrew-sleight/releases/download/sleight-mcp-0.9.1"
-    sha256                               arm64_tahoe:   "b474e26a881a86a0ec43812daa60346ac6b7092726d598958ea9b523d4ae1299"
-    sha256                               arm64_sequoia: "60bf4b3891658d38f960868ae578f55f87b086b74749b67aec5b7b0f24cdbfc1"
-    sha256                               arm64_sonoma:  "e36e46270be8c0cdcd0f6effb3ba5abcdb3cc4b4093fa8b3454ce34da0719941"
-    sha256 cellar: :any_skip_relocation, sequoia:       "6006a9fb3c72874340769eb4da9b5742930bd596ba7ceb134f9034e3d0f0ce02"
+    root_url "https://github.com/wuwuwu/homebrew-sleight/releases/download/sleight-mcp-0.9.2"
+    sha256 arm64_tahoe:   "94fda21dad6df81274050d94dbe6a022822265ad889635c0a43fc466c6b78fbe"
+    sha256 arm64_sequoia: "26348cba429c95e23788f41007ca8bab82c417c9406cb0e45a66154d6b0bf735"
   end
 
   depends_on macos: :sonoma # macOS 14+ (bare symbol = this version or newer)
