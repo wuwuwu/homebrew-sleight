@@ -15,11 +15,12 @@ jobs:
         # the others' bottle builds, so fail-fast is off. Cover the common
         # arch/OS spread so most users pour a bottle instead of building from
         # source (which triggers the Xcode-license gate):
-        #   macos-14        -> arm64_sonoma   (min supported, Apple Silicon)
+        # (macos-14 / arm64_sonoma dropped 2026-12-23: GitHub no longer offers
+        # that runner. Apple Silicon on macOS 14 installs from the zip.)
         #   macos-15        -> arm64_sequoia  (most common today)
         #   macos-15-intel  -> sequoia        (Intel)
         #   macos-26        -> arm64_tahoe    (latest, Apple Silicon)
-        os: [ macos-14, macos-15, macos-15-intel, macos-26 ]
+        os: [ macos-15, macos-15-intel, macos-26 ]
     runs-on: ${{ matrix.os }}
     permissions:
       actions: read
