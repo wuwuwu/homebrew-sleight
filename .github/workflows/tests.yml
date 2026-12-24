@@ -18,9 +18,12 @@ jobs:
         # (macos-14 / arm64_sonoma dropped 2026-12-23: GitHub no longer offers
         # that runner. Apple Silicon on macOS 14 installs from the zip.)
         #   macos-15        -> arm64_sequoia  (most common today)
-        #   macos-15-intel  -> sequoia        (Intel)
+        # (macos-15-intel / sequoia dropped 2026-12-23: Homebrew has no Intel
+        # bottles for shellcheck's dependencies, so the tap-syntax step built
+        # GHC from source, 3 h a run. Intel Macs install from the zip, which
+        # holds a universal binary.)
         #   macos-26        -> arm64_tahoe    (latest, Apple Silicon)
-        os: [ macos-15, macos-15-intel, macos-26 ]
+        os: [ macos-15, macos-26 ]
     runs-on: ${{ matrix.os }}
     permissions:
       actions: read
